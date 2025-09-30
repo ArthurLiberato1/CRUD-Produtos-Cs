@@ -1,0 +1,12 @@
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\bin\Debug\net9.0\ProdutosLibrary.deps.json
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\bin\Debug\net9.0\ProdutosLibrary.dll
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\bin\Debug\net9.0\ProdutosLibrary.pdb
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.csproj.AssemblyReference.cache
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.AssemblyInfoInputs.cache
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.AssemblyInfo.cs
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.csproj.CoreCompileInputs.cache
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.dll
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\refint\ProdutosLibrary.dll
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ProdutosLibrary.pdb
+C:\Users\arthu\source\repos\ProdutosLibrary\ProdutosLibrary\obj\Debug\net9.0\ref\ProdutosLibrary.dll

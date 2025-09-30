@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ProdutosAPI</name>
+    </assembly>
+    <members>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.ObterTodosProdutos">
+            <summary>
+            Listar todos os produtos
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.ObterProdutoId(System.Int32)">
+            <summary>
+            Obter produto pelo Id
+            </summary>
+            <param name="id">Id do produto</param>
+            <returns>Retorna o produto correspondente ao Id fornecido</returns>
+        </member>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.AdicionarProduto(ProdutosAPI.DTOs.Produtos.ProdutoCriarRequest)">
+            <summary>
+            Adicionar novo produto
+            </summary>
+            <param name="request">Dados do produto para cadastro</param>
+            <response code="200">Produto cadastrado com sucesso!</response>
+            <response code="400">Retorna erros de validação</response>
+            <response code="500">Retorna erros caso ocorram</response>
+            <returns></returns>
+        </member>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.AlterarProdutosAsync(System.Int32,ProdutosAPI.DTOs.Produtos.ProdutoAlterarRequest)">
+            <summary>
+            Alterar Produto pelo id
+            </summary>
+            <param name="id"> Id do produtos a ser alterado</param>
+            <param name="request"> dados a serem alterados do produto</param>
+            <returns></returns>
+        </member>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.DeletarProdutoAsync(System.Int32)">
+            <summary>
+            Deletar Produto
+            </summary>
+            <param name="id">Id do produto a ser removido</param>
+            <returns></returns>
+        </member>
+        <member name="M:ProdutosAPI.Controllers.ProdutosController.ObterProdutoNome(System.String)">
+            <summary>
+            Obter produto pelo Nome
+            </summary>
+            <param name="nome">nome do produto</param>
+            <returns>Retorna o produto correspondente ao Id fornecido</returns>
+        </member>
+    </members>
+</doc>

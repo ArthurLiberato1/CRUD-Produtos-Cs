@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8EBBD45-0EC7-4C76-BAA8-885B6CE585EC}|ProdutosAPI\\ProdutosAPI.csproj|c:\\users\\arthu\\source\\repos\\produtoslibrary\\produtosapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8EBBD45-0EC7-4C76-BAA8-885B6CE585EC}|ProdutosAPI\\ProdutosAPI.csproj|solutionrelative:produtosapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|c:\\users\\arthu\\source\\repos\\produtoslibrary\\produtoslibrary\\services\\produtosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|solutionrelative:produtoslibrary\\services\\produtosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|c:\\users\\arthu\\source\\repos\\produtoslibrary\\produtoslibrary\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|solutionrelative:produtoslibrary\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|c:\\users\\arthu\\source\\repos\\produtoslibrary\\produtoslibrary\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC33271B-7A60-480C-B169-134DD293B3B1}|ProdutosLibrary\\ProdutosLibrary.csproj|solutionrelative:produtoslibrary\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8EBBD45-0EC7-4C76-BAA8-885B6CE585EC}|ProdutosAPI\\ProdutosAPI.csproj|c:\\users\\arthu\\source\\repos\\produtoslibrary\\produtosapi\\dtos\\produtos\\produtoobterresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8EBBD45-0EC7-4C76-BAA8-885B6CE585EC}|ProdutosAPI\\ProdutosAPI.csproj|solutionrelative:produtosapi\\dtos\\produtos\\produtoobterresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoObterResponse.cs",
+              "DocumentMoniker": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosAPI\\DTOs\\Produtos\\ProdutoObterResponse.cs",
+              "RelativeDocumentMoniker": "ProdutosAPI\\DTOs\\Produtos\\ProdutoObterResponse.cs",
+              "ToolTip": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosAPI\\DTOs\\Produtos\\ProdutoObterResponse.cs",
+              "RelativeToolTip": "ProdutosAPI\\DTOs\\Produtos\\ProdutoObterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:16:20.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "ProdutosLibrary\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "ProdutosLibrary\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAswKUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T12:44:27.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutosService.cs",
+              "DocumentMoniker": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Services\\ProdutosService.cs",
+              "RelativeDocumentMoniker": "ProdutosLibrary\\Services\\ProdutosService.cs",
+              "ToolTip": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Services\\ProdutosService.cs",
+              "RelativeToolTip": "ProdutosLibrary\\Services\\ProdutosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:37:21.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "ProdutosLibrary\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosLibrary\\Entities\\Produto.cs",
+              "RelativeToolTip": "ProdutosLibrary\\Entities\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:49:09.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosAPI\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "ProdutosAPI\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\arthu\\source\\repos\\ProdutosLibrary\\ProdutosAPI\\Controllers\\ProdutosController.cs*",
+              "RelativeToolTip": "ProdutosAPI\\Controllers\\ProdutosController.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:25:48.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
